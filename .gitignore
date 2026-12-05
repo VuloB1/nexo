@@ -1,6 +1,7 @@
 # build output (the installer is published as a release asset instead)
 /Nexo.exe
 /dist/
+/Nexo-Rust-GPUI/target/
 
 # local scratch
 /tools/_*
